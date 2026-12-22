@@ -1,4 +1,32 @@
-{% if site.disqus_username %}
+{% comment %}
+  Comments. Commentics (self-hosted on thekollurus.com, shared with ajablog) takes over
+  once site.commentics.url is set in _config.yml; otherwise Disqus is used.
+{% endcomment %}
+{% if site.commentics.url and site.commentics.url != "" %}
+<section class="comments commentics-panel">
+    <h3>{{ site.translations.text.comments | default: "Comments" }}</h3>
+    <p class="commentics-note">No sign-in needed. Comments are checked for spam, and any that look suspicious wait for approval before they appear.</p>
+    <script>
+        var commentics_config = {
+            {% comment %} Prefixed so these pages can never collide with ajablog's in the shared Commentics database. {% endcomment %}
+            'identifier': {{ page.url | prepend: 'itmusings:' | jsonify }},
+            'reference' : {{ page.title | jsonify }},
+            'url'       : {{ page.url | prepend: site.commentics.page_base | jsonify }}
+        };
+    </script>
+    <div id="commentics"></div>
+    {% comment %} embed.js finds its own address from this tag, so it must load without async/defer. {% endcomment %}
+    <script src="{{ site.commentics.url }}embed.js"></script>
+</section>
+<style>
+    /* The shared Commentics theme is light-on-dark, so the comments sit on a dark panel here. */
+    .commentics-panel { background: #1c1d26; color: rgba(255, 255, 255, 0.85); border-radius: 8px; padding: 1.5em 1.75em; margin-top: 2em; }
+    .commentics-panel h3 { color: #fff; margin-top: 0; }
+    .commentics-panel .commentics-note { font-size: 0.85em; opacity: 0.75; }
+    .commentics-panel #cmtx_iframe { width: 100%; border: 0; }
+</style>
+{% elsif site.disqus_username %}
+
 
 <section class="comments">
     <h3>{{ site.translations.text.comments | default: "Comments" }}</h3>

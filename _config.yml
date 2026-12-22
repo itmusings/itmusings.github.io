@@ -35,6 +35,11 @@ email: raja@thekollurus.com
 author_name: Raja Shankar Kolluru
 # See: https://disqus.com/
 disqus_username: itmusings-com
+# Commentics (self-hosted on HostPapa, shared with ajablog). When url is set, it replaces Disqus.
+commentics:
+  url: "https://comments.thekollurus.com/comments/"
+  # Always tell Commentics the live address, even on localhost, because it only accepts registered domains.
+  page_base: "https://itmusings.com"
 # Contact Form Setting
 # See: https://formspree.io/
 formspree_form_id: formspree_form_id
