@@ -13,6 +13,8 @@ show_hero: true
 menu:
   - title: Vibe Coder
     url: https://vibecoder.itmusings.com
+  - title: Reading Guide
+    url: /reading-guide/
   - title: Agility
     url: /category/agility
   - title: Architecture
