@@ -45,3 +45,5 @@ A few pre-requisites for agile in my opinion are:
 5\. I am a big fan of domain modeling and evangelizing an ubiquitous language for the project (See the book [Domain Driven Design ](http://books.google.co.in/books?id=7dlaMs0SECsC&dq=domain+driven+design&pg=PP1&ots=ulyR32R6t2&sig=V4lBbLYUsNy7QmJuuQLALq5gd_s&hl=en&prev=http://www.google.co.in/search?q=Domain+driven+design&ie=utf-8&oe=utf-8&rls=FlockInc.:en-US:official&client=firefox&sa=X&oi=print&ct=title&cad=one-book-with-thumbnail)\- Highly recommended) An agile project with an evolving domain model and language is almost sure to be a success.
 
 In summary, by embracing the agile tenet of refactoring, we should be able to provide a design that evolves with the project and would eventually become complex enough to handle all the projects' needs.
+
+(For the spiritual side of this idea, see [Karma & Innovation](https://ajablog.github.io/musings/2008/08/07/karma-innovation.html) on my other blog, On Gods and Sages.)
