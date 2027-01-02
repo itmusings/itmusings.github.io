@@ -4,6 +4,7 @@ author: raja
 description: Why enterprises starve between two bundles of hay, and how to stop comparing and start building.
 date: 2027-04-29 00:00:00
 layout: post
+image: /images/buridans-donkey.jpg
 category: architecture
 home_page: true
 tags:
